@@ -1,0 +1,6 @@
+# Never commit secrets or caches
+.streamlit/secrets.toml
+.env
+__pycache__/
+.pytest_cache/
+*.pyc
