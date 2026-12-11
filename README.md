@@ -1,7 +1,6 @@
 # Drone Security Analyst Agent
 
 **Live app:** https://drone-security-analystt.streamlit.app/
-**Code:** https://github.com/BiswajeetPanda6574/drone-security-analyst
 
 Built for the FlytBase agentic AI engineer assignment.
 
